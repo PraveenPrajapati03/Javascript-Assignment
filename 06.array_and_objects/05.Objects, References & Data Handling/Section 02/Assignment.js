@@ -26,3 +26,37 @@ adding(arr)
 console.log(arr)
 
 // Q4
+function objChanger(obj) {
+    obj = {
+        name : "NaN",
+        age : "NaN"
+    }
+    return obj
+};
+let student = {
+    name : "Mohit",
+    marks : 100
+};
+objChanger(student);
+console.log(student)
+
+// Q5
+function change(x) {
+    x = 200;
+}
+var num = 50;
+change(num);
+console.log(num);
+// Output==>50
+
+// Q6
+function update(obj) {
+    obj.city = "Delhi";
+}
+var person = { city: "Jaipur" };
+update(person);
+console.log(person.city);
+// Output==>Delhi
+
+// Q7
+// We say that JavaScript has only "Call by Value" even when working with objects because, for objects, value of reference is copied. This is called Call by Sharing.
