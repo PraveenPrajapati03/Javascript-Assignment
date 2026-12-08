@@ -12,7 +12,7 @@ console.log(colors);
 
 // Q3
 let student = {
-    name : "Mohit",
+    name : "praveen",
     marks : 100
 };
 Object.freeze(student);
